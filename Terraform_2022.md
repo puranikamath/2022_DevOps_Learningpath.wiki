@@ -16,6 +16,8 @@ resource "aws_security_group" "webserver_access" {
                 cidr_blocks = ["0.0.0.0/0"]
         }
 
+
+![AWS CL](https://www.google.com/url?hl=en-GB&q=https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip&sa=D&source=meet&ust=1658200725401764&usg=AOvVaw2DyS_yiS0K8S2xICu1Vlj_)
         ingress {
                 from_port = 22
                 to_port = 22
